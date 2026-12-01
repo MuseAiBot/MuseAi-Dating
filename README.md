@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Dating&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Dating banner" />
 # MuseAi-Dating
+![Muse AI Dating hero banner](assets/hero.svg)
+
 > Thin Android and Electron wrapper around the live Muse AI Dating space — the apps load the live space at runtime.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
