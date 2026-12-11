@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Dating, please cite it as below."
+type: software
+title: MuseAi-Dating
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Thin Android and Electron wrapper around the live Muse AI Dating space — the apps load the live space at runtime."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Dating"
+url: "https://museaibot.github.io/MuseAi-Dating/"
+license: MIT
+keywords:
+  - android
+  - android-app
+  - dating
+  - electron
+  - fedpromptly
+  - kotlin
+  - mobile
+  - muse-ai
