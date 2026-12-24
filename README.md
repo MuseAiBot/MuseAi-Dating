@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-Dating
-![Muse AI Dating hero banner](assets/hero.svg)
+
 
 > Thin Android and Electron wrapper around the live Muse AI Dating space — the apps load the live space at runtime.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
